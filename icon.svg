@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="skGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA002C"/>
+      <stop offset="55%" stop-color="#FF6B00"/>
+      <stop offset="100%" stop-color="#FF9E1B"/>
+    </linearGradient>
+    <radialGradient id="ambientGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="#FFFFFF"/>
+  <circle cx="256" cy="256" r="230" fill="url(#ambientGlow)"/>
+  <rect x="44" y="44" width="424" height="424" rx="92" fill="url(#skGrad)"/>
+  <path d="M256 112 L274 148 L314 140 L318 180 L356 194 L340 232 L368 262 L336 288 L348 326 L308 334 L300 374 L262 360 L234 390 L208 360 L170 374 L162 334 L122 326 L134 288 L102 262 L130 232 L114 194 L152 180 L156 140 L196 148 Z" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round" opacity="0.24"/>
+  <text x="256" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="136" fill="#FFFFFF" letter-spacing="-6">PD</text>
+  <rect x="146" y="316" width="220" height="36" rx="18" fill="#FFFFFF" opacity="0.95"/>
+  <text x="256" y="340" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="20" fill="#EA002C" letter-spacing="2">PLANT DAILY</text>
+</svg>

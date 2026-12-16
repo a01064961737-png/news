@@ -1,0 +1,18 @@
+{
+  "name": "PLANT DAILY | 설비·공무·생산기술 실시간 신문",
+  "short_name": "PLANT DAILY",
+  "description": "설비보전·공무·생산기술 직무 특화 29대 타깃 대기업 실시간 시세·뉴스 API 연동 브리핑 앱",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FF6B00",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
